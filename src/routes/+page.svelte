@@ -1,13 +1,16 @@
 <main>
-	<p>Hi, I'm Yiji. I was born in China and live in [Your City], [Your Country].</p>
+	<p>Hi, I'm Yiji. I was born in 1989.</p>
 
 	<p>
 		I like to make things for people who make things. I'm currently crafting [Your Project].
 		Previously, I built products as a software engineer at [Company 1], [Company 2], and [Company 3].
-	</p>
+    
+    </p>
 
 	<p>
-		Feel free to say <a href="mailto:hiyayiji@gmail.com">hello</a>, fork my <a href="https://github.com/yayiji">code</a>, or share my <a href="https://x.com/ya_yiji">tweets</a>.
+		Reach out and say <a href="mailto:hiyayiji@gmail.com">hi</a>,
+		check out my <a href="https://github.com/yayiji">code</a>,
+		or follow my <a href="https://x.com/ya_yiji">thoughts</a>.
     </p>
 </main>
 
