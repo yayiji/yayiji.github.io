@@ -1,8 +1,6 @@
 <main>
-    <p>Hi, I'm Yiji Ya.</p>
-
     <p>
-        I was previously an Android developer from 2015 to 2021, but I failed to
+        Hi, I'm Yiji Ya. I was previously an Android developer from 2015 to 2021, but I failed to
         enjoy that environment. From 2021 to 2023, I almost quit programming and
         did nothing. Now, I am coding with Svelte 5 and love it.
     </p>
