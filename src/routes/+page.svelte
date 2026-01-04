@@ -1,17 +1,15 @@
 <main>
     <p>
-        Hi, I'm Yiji Ya. I was previously an Android developer from 2015 to 2021, but I failed to
-        enjoy that environment. From 2021 to 2023, I almost quit programming and
-        did nothing. Now, I am coding with Svelte 5 and love it.
+        Hi, I'm Yiji Ya. I was previously an Android developer from 2015 to
+        2021, but I failed to enjoy that environment. From 2021 to 2023, I
+        almost quit programming and did nothing. Now, I am coding with Svelte 5
+        and love it.
     </p>
 
     <p>
         I'm open to opportunities. Feel free to reach out at <a
             href="mailto:hiyayiji@gmail.com">hiyayiji@gmail.com</a
-        >
-    </p>
-
-    <p>
+        >.
         Check out my <a href="https://github.com/yayiji">code</a>, or follow my
         <a href="https://x.com/ya_yiji">thoughts</a>.
     </p>
