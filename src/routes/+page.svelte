@@ -32,7 +32,8 @@
 
     p {
         margin: 0 0 1.5rem 0;
-        font-size: 1.125rem;
+        /* line-height: 1.5; */
+        font-size: 1rem;
     }
 
     a {
