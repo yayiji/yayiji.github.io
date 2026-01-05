@@ -1,5 +1,5 @@
 <script>
-    import map from '$lib/assets/map.svg';
+    import map from "$lib/assets/map.svg";
 </script>
 
 <main>
@@ -13,17 +13,16 @@
 
     <div class="content">
         <p>
-            Hi, I'm Yiji Ya. I was previously an Android developer from 2015 to
-            2021, but I failed to enjoy that environment. From 2021 to 2023, I
-            nearly stopped programming and did nothing until AI came into my life.
-            Now, I am vide coding with Svelte 5, and I love it.
+            Hi! I'm Yiji Ya, a software developer in Guangzhou, China. I was
+            previously an Android developer from 2015 to 2021, but I failed to
+            enjoy that environment. From 2021 to 2023, I nearly stopped
+            programming and did nothing until AI came into my life. Now, I am
+            vide coding with Svelte 5, and I love it.
         </p>
 
         <p>
-            I'm open to opportunities. Feel free to reach out at <a
-                href="mailto:hiyayiji@gmail.com">hiyayiji@gmail.com</a
-            >. Check out my <a href="https://github.com/yayiji">code</a>, or follow
-            my
+            Feel free to say <a href="mailto:hiyayiji@gmail.com">hi</a>. Check
+            out my <a href="https://github.com/yayiji">code</a>, or follow my
             <a href="https://x.com/ya_yiji">thoughts</a>.
         </p>
     </div>
