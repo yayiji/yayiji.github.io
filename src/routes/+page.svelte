@@ -71,12 +71,12 @@
 
     :global(body.theme-dark) .map-asset img {
         filter: invert(1);
-        opacity: 0.3;
+        opacity: 0.5;
     }
 
     :global(body.theme-light) .map-asset img {
         filter: none;
-        opacity: 0.2;
+        opacity: 0.5;
     }
 
     .map-marker,
