@@ -13,7 +13,7 @@
 
     <div class="content">
         <p>
-            Hi! I'm Yiji Ya, a software developer in Guangzhou, China. I was
+            Hi! I'm Yiji Ya, a software developer based in Guangzhou, China. I was
             previously an Android developer from 2015 to 2021, but I failed to
             enjoy that environment. From 2021 to 2023, I nearly stopped
             programming and did nothing until AI came into my life. Now, I am
@@ -21,7 +21,7 @@
         </p>
 
         <p>
-            Feel free to say <a href="mailto:hiyayiji@gmail.com">hi</a>. Check
+            Feel free to say <a href="mailto:hiyayiji@gmail.com">hi</a>, check
             out my <a href="https://github.com/yayiji">code</a>, or follow my
             <a href="https://x.com/ya_yiji">thoughts</a>.
         </p>
