@@ -1,3 +1,4 @@
+@import '@fontsource-variable/inter';
 @import '@fontsource/lato';
 
 :root {
@@ -5,8 +6,8 @@
     --bg-color: #0a0a0a;
     --text-color: #ffffff;
     --link-color: #ffffff;
-    --font-body: -apple-system, BlinkMacSystemFont, "Lato", 'Segoe UI', Roboto, Oxygen, Ubuntu,
-        Cantarell, sans-serif;
+    --font-body: 'Inter Variable', 'Inter', "Avenir Next", -apple-system, BlinkMacSystemFont, "Lato",
+        'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
 }
 
 .theme-dark {
