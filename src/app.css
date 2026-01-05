@@ -12,8 +12,6 @@
 
 .theme-dark {
     color-scheme: dark;
-    --bg-color: #0a0a0a;
-    --bg-color: #1f1f1f;
     --bg-color: #111;
     --text-color: #f8f8f8;
     --link-color: #ffffff;
