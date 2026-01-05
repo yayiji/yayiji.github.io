@@ -4,6 +4,7 @@
 	import { browser } from '$app/environment';
 
 	let theme = $state('dark');
+	let themeInitialized = $state(false);
 	// theme = 'light';
 	let { children } = $props();
 
@@ -15,6 +16,20 @@
 		if (!browser) return;
 		document.body.classList.remove('theme-light', 'theme-dark');
 		document.body.classList.add(theme === 'light' ? 'theme-light' : 'theme-dark');
+	});
+
+	$effect(() => {
+		if (!browser || themeInitialized) return;
+		const stored = localStorage.getItem('theme');
+		if (stored === 'light' || stored === 'dark') {
+			theme = stored;
+		}
+		themeInitialized = true;
+	});
+
+	$effect(() => {
+		if (!browser || !themeInitialized) return;
+		localStorage.setItem('theme', theme);
 	});
 
 	$effect(() => {
