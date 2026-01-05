@@ -1,19 +1,33 @@
 @import '@fontsource/lato';
 
-@font-face {
-	font-family: 'TeX Gyre Adventor';
-	src: url('/fonts/texgyreadventor-regular.otf') format('opentype');
-	font-weight: 400;
-	font-style: normal;
-	font-display: swap;
+:root {
+    color-scheme: light dark;
+    --bg-color: #0a0a0a;
+    --text-color: #ffffff;
+    --link-color: #ffffff;
+    --font-body: -apple-system, BlinkMacSystemFont, 'Lato', 'Segoe UI', Roboto, Oxygen, Ubuntu,
+        Cantarell, sans-serif;
+}
+
+.theme-dark {
+    color-scheme: dark;
+    --bg-color: #0a0a0a;
+    --text-color: #ffffff;
+    --link-color: #ffffff;
+}
+
+.theme-light {
+    color-scheme: light;
+    --bg-color: #f6f4ef;
+    --text-color: #141414;
+    --link-color: #141414;
 }
 
 body {
-	margin: 0;
-	padding: 0;
-	background-color: #0a0a0a;
-	color: #ffffff;
-    font-family: -apple-system, BlinkMacSystemFont, "Lato", 'TeX Gyre Adventor', 'Segoe UI', Roboto,
-		Oxygen, Ubuntu, Cantarell, sans-serif;
-	line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-body);
+    line-height: 1.6;
 }

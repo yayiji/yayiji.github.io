@@ -19,11 +19,15 @@
     main {
         max-width: 600px;
         margin: 0 auto;
-        padding: 2rem;
+        padding-inline: 2rem;
+        padding-top: clamp(2rem, 6vh, 4rem);
+        padding-bottom: clamp(3rem, 10vh, 6rem);
+        box-sizing: border-box;
         display: flex;
         flex-direction: column;
         justify-content: center;
         min-height: 100vh;
+        min-height: 100svh;
     }
 
     p {
@@ -33,7 +37,7 @@
     }
 
     a {
-        color: #ffffff;
+        color: var(--link-color);
         text-decoration: underline;
         text-underline-offset: 3px;
     }
