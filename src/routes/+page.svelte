@@ -57,9 +57,9 @@
 
     .map-asset {
         position: relative;
-        width: min(600px, 100%);
-        --marker-x: 81.5%;
-        --marker-y: 37.2%;
+        width: min(600px, 85vw);
+        --marker-x: 81.7%;
+        --marker-y: 46.1%;
     }
 
     .map-asset img {
