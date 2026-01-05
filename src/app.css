@@ -6,7 +6,7 @@
     --bg-color: #0a0a0a;
     --text-color: #f8f8f8;
     --link-color: #ffffff;
-    --font-body: 'Inter Variable', 'Inter', "Avenir Next", -apple-system, BlinkMacSystemFont, "Lato",
+    --font-body: -apple-system, BlinkMacSystemFont, 'Inter Variable', 'Inter', "Avenir Next", "Lato",
         'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
 }
 
