@@ -12,16 +12,17 @@
     </div>
 
     <div class="content">
+        <p>Hi, I'm Yiji Ya, a software developer living in Guangzhou, China.</p>
+
         <p>
-            Hi! I'm Yiji Ya, a software developer based in Guangzhou, China. I was
-            previously an Android developer from 2015 to 2021, but I failed to
-            enjoy that environment. From 2021 to 2023, I nearly stopped
-            programming and did nothing until AI came into my life. Now, I am
-            vide coding with Svelte 5, and I love it.
+            I was previously an Android developer from 2015 to 2021, but I
+            failed to enjoy that environment. From 2021 to 2023, I nearly
+            stopped programming and did nothing until AI came into my life. Now,
+            I am vide coding with Svelte 5, and I love it.
         </p>
 
         <p>
-            Feel free to say <a href="mailto:hiyayiji@gmail.com">hi</a>, check
+            Feel free to say <a href="mailto:hiyayiji@gmail.com">hello</a>, check
             out my <a href="https://github.com/yayiji">code</a>, or follow my
             <a href="https://x.com/ya_yiji">thoughts</a>.
         </p>
@@ -109,7 +110,7 @@
     }
 
     p {
-        margin: 0 0 1.5rem 0;
+        margin: 0 0 0.85rem 0;
         /* line-height: 1.5; */
         font-size: 1rem;
     }
