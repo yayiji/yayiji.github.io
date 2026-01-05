@@ -5,13 +5,15 @@
     --bg-color: #0a0a0a;
     --text-color: #ffffff;
     --link-color: #ffffff;
-    --font-body: -apple-system, BlinkMacSystemFont, 'Lato', 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    --font-body: -apple-system, BlinkMacSystemFont, "Lato", 'Segoe UI', Roboto, Oxygen, Ubuntu,
         Cantarell, sans-serif;
 }
 
 .theme-dark {
     color-scheme: dark;
     --bg-color: #0a0a0a;
+    --bg-color: #1f1f1f;
+    --bg-color: #111;
     --text-color: #ffffff;
     --link-color: #ffffff;
 }
@@ -19,6 +21,7 @@
 .theme-light {
     color-scheme: light;
     --bg-color: #f6f4ef;
+    /* --bg-color: #f5f6ee; */
     --text-color: #141414;
     --link-color: #141414;
 }

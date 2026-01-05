@@ -3,8 +3,8 @@
 	import favicon from '$lib/assets/favicon.svg';
 	import { browser } from '$app/environment';
 
-	// let theme = 'dark';
-	let theme = 'light';
+	let theme = 'dark';
+	// theme = 'light';
 	let { children } = $props();
 
 	$effect(() => {

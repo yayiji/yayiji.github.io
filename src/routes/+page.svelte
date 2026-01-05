@@ -1,9 +1,9 @@
 <main>
     <p>
         Hi, I'm Yiji Ya. I was previously an Android developer from 2015 to
-        2021, but I failed to enjoy that environment. Then, I quit my job. From
-        2021 to 2023, I nearly stopped programming and did nothing until AI came
-        into my life. Now, I am vide coding with Svelte 5, and I love it.
+        2021, but I failed to enjoy that environment. From 2021 to 2023, I
+        nearly stopped programming and did nothing until AI came into my life.
+        Now, I am vide coding with Svelte 5, and I love it.
     </p>
 
     <p>
