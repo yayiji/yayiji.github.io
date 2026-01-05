@@ -112,7 +112,7 @@
     p {
         margin: 0 0 0.9rem 0;
         /* line-height: 1.5; */
-        font-size: 1rem;
+        font-size: 0.96rem;
     }
 
     a {

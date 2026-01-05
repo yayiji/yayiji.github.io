@@ -4,7 +4,7 @@
 :root {
     color-scheme: light dark;
     --bg-color: #0a0a0a;
-    --text-color: #ffffff;
+    --text-color: #f8f8f8;
     --link-color: #ffffff;
     --font-body: 'Inter Variable', 'Inter', "Avenir Next", -apple-system, BlinkMacSystemFont, "Lato",
         'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
@@ -15,7 +15,7 @@
     --bg-color: #0a0a0a;
     --bg-color: #1f1f1f;
     --bg-color: #111;
-    --text-color: #ffffff;
+    --text-color: #f8f8f8;
     --link-color: #ffffff;
 }
 
