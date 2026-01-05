@@ -150,9 +150,14 @@
 	}
 
 	.map-marker {
-		width: 10px;
-		height: 10px;
-		background: var(--marker-color);
+		width: 26px;
+		height: 26px;
+		background: radial-gradient(
+			circle,
+			var(--marker-color) 0%,
+			var(--marker-color) 5px,
+			transparent 5px
+		);
 		color: var(--marker-color);
 		box-shadow: 0 0 12px currentColor;
 		pointer-events: auto;
