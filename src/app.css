@@ -11,8 +11,8 @@
         'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo,
         Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
-    --font-body: var(--font-mono); /* or var(--font-sans) */
-    --font-size: 1rem;
+    --font-body: var(--font-sans); /* or var(--font-sans) */
+    --font-size: 15px;
 }
 
 .theme-dark {
