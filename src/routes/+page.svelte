@@ -75,7 +75,7 @@
     </div>
 
     <div class="content">
-        <p>Hi, I'm Yiji Ya (牙奕集), a software developer living in Guangzhou, China.</p>
+        <p>Hi, I'm Yiji Ya (牙奕集), a indie developer living in Guangzhou, China.</p>
 
         <p>
             I was previously an Android developer from 2015 to 2021, 
