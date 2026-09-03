@@ -93,18 +93,18 @@
         <br />
 
         <section class="projects" aria-labelledby="projects-heading">
-            <h2 id="projects-heading">Projects</h2>
+            <p id="projects-heading">Projects</p>
             <ul>
                 <li>
-                    - <a href="https://timelll.com">timelll.com</a>, a lightweight
+                    <a href="https://timelll.com">Timelll</a>, a lightweight
                     note taking app.
                 </li>
                 <li>
-                    - <a href="https://ulinks.app">ulinks.app</a>, a YouTube watch
+                    <a href="https://ulinks.app">Ulinks</a>, a YouTube watch
                     later app.
                 </li>
                 <li>
-                    - <a href="https://readbert.vercel.app">readbert.vercel.app</a>,
+                    <a href="https://readbert.vercel.app">Readbert</a>,
                     a Dilbert reader.
                 </li>
             </ul>
@@ -209,7 +209,7 @@
         margin: 0 0 1rem 0;
     }
 
-    .projects h2 {
+    .projects p {
         margin: 0 0 1rem 0;
         font-weight: 600;
     }
