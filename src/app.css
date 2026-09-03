@@ -1,13 +1,18 @@
 @import '@fontsource-variable/inter';
 @import '@fontsource/lato';
+@import '@fontsource-variable/jetbrains-mono/wght.css';
 
 :root {
     color-scheme: light dark;
     --bg-color: #0a0a0a;
     --text-color: #f8f8f8;
     --link-color: #ffffff;
-    --font-body: -apple-system, BlinkMacSystemFont, 'Inter Variable', 'Inter', "Avenir Next", "Lato",
+    --font-sans: -apple-system, BlinkMacSystemFont, 'Inter Variable', 'Inter', "Avenir Next", "Lato",
         'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo,
+        Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+    --font-body: var(--font-mono); /* or var(--font-sans) */
+    --font-size: 1rem;
 }
 
 .theme-dark {
@@ -31,5 +36,6 @@ body {
     background-color: var(--bg-color);
     color: var(--text-color);
     font-family: var(--font-body);
+    font-size: var(--font-size);
     line-height: 1.6;
 }

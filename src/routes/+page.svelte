@@ -89,6 +89,28 @@
             or follow my
             <a href="https://x.com/ya_yiji">thoughts</a> on X.
         </p>
+
+        <br />
+
+        <section class="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+            <ul>
+                <li>
+                    - <a href="https://timelll.com">timelll.com</a>, a lightweight
+                    note taking app.
+                </li>
+                <li>
+                    - <a href="https://ulinks.app">ulinks.app</a>, a YouTube watch
+                    later app.
+                </li>
+                <li>
+                    - <a href="https://readbert.vercel.app">readbert.vercel.app</a>,
+                    a Dilbert reader.
+                </li>
+            </ul>
+        </section>
+
+        
     </div>
 </main>
 
@@ -181,7 +203,29 @@
 
     p {
         margin: 0 0 1rem 0;
-        font-size: 1rem;
+    }
+
+    .projects {
+        margin: 0 0 1rem 0;
+    }
+
+    .projects h2 {
+        margin: 0 0 1rem 0;
+        font-weight: 600;
+    }
+
+    .projects ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .projects li {
+        margin: 0 0 1rem 0;
+    }
+
+    .projects li:last-child {
+        margin-bottom: 0;
     }
 
     a {
