@@ -221,7 +221,15 @@
     }
 
     .projects li {
+        position: relative;
         margin: 0 0 1rem 0;
+        padding-left: 1.15em;
+    }
+
+    .projects li::before {
+        content: "•";
+        position: absolute;
+        left: 0;
     }
 
     .projects li:last-child {
