@@ -78,17 +78,16 @@
         <p>Hi, I'm Yiji Ya (牙奕集), a software developer living in Guangzhou, China.</p>
 
         <p>
-            I was previously an Android developer from 2015 to 2021, but I
-            failed to enjoy that environment. From 2021 to 2023, I nearly
-            stopped programming and did nothing until AI came into my life. Now,
-            I am vide coding with Svelte 5, and I love it.
+            I was previously an Android developer from 2015 to 2021, 
+            but didn't enjoy it. From 2021 to 2024, I nearly
+            stopped programming and did nothing until AI came into my life. 
+            Now, I am vide coding with Svelte 5, and I love it.
         </p>
 
         <p>
             Feel free to say <a href="mailto:hiyayiji@gmail.com">hello</a>,
-            check out my
-            <a href="https://github.com/yayiji">code</a>, or follow my
-            <a href="https://x.com/ya_yiji">thoughts</a>.
+            or follow my
+            <a href="https://x.com/ya_yiji">thoughts</a> on X.
         </p>
     </div>
 </main>
