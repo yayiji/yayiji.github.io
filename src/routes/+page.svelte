@@ -75,18 +75,21 @@
     </div>
 
     <div class="content">
-        <p>Hi, I'm Yiji Ya (牙奕集), a indie developer living in Guangzhou, China.</p>
-
         <p>
-            I was previously an Android developer from 2015 to 2021, 
-            but didn't enjoy it. From 2021 to 2024, I nearly
-            stopped programming and did nothing until AI came into my life. 
-            Now, I am vide coding with Svelte 5, and I love it.
+            Hi, I'm Yiji Ya (牙奕集), a indie developer living in Guangzhou,
+            China.
         </p>
 
         <p>
-            Feel free to say <a href="mailto:hiyayiji@gmail.com">hello</a>,
-            or follow my
+            I was previously an Android developer from 2015 to 2021, but didn't
+            enjoy it. From 2021 to 2024, I nearly stopped programming and did
+            nothing until AI came into my life. Now, I am vide coding with
+            Svelte 5, and I love it.
+        </p>
+
+        <p>
+            Feel free to say <a href="mailto:hiyayiji@gmail.com">hello</a>, or
+            follow my
             <a href="https://x.com/ya_yiji">thoughts</a> on X.
         </p>
 
@@ -103,17 +106,15 @@
                     <a href="https://readlll.com">Readlll</a>, a reading app.
                 </li>
                 <li>
+                    <a href="https://readbert.vercel.app">Readbert</a>, a
+                    Dilbert reader.
+                </li>
+                <li>
                     <a href="https://ulinks.app">Ulinks</a>, a YouTube watch
                     later app.
                 </li>
-                <li>
-                    <a href="https://readbert.vercel.app">Readbert</a>,
-                    a Dilbert reader.
-                </li>
             </ul>
         </section>
-
-        
     </div>
 </main>
 
